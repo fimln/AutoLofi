@@ -1,0 +1,16 @@
+# PyInstaller
+dist/
+build/
+*.spec
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Binaries (distribute separately)
+yt-dlp.exe
+al.exe
+
+# Temp
+*.ts
